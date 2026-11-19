@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-The BlueJ Telemetry Extension is a Java-based tool developed for COMP3607 Software Engineering II.
+The BlueJ Telemetry Extension is a Java-based tool developed for COMP3607 Object Oriented Programming II.
 
 ## Project Objectives
 
