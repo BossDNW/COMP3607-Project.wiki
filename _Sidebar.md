@@ -4,7 +4,7 @@
 ## General
 
 - [[Home]]
-- [[Team-and-Scope]]
+- [[Project-Scope]]
 - [[System-Architecture]]
 - [[Installation-and-Usage]]
 
