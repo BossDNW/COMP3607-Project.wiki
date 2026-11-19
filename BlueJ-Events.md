@@ -1,7 +1,6 @@
-
 # BlueJ Event Collection
 
-**Responsible member:** [Member 1]
+**Responsible member:** D'mari Williams
 
 **Main class:** `BlueJTelemetryExtension.java`
 

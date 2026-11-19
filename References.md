@@ -1,4 +1,3 @@
-
 # References and Limitations
 
 ## References
@@ -99,7 +98,7 @@ PDF output is limited to two pages and may shorten lengthy diagnostic messages o
 
 ## AI-Assisted Development
 
-[Describe any AI-assisted development or documentation work according to the course's disclosure requirements, where applicable.]
+AI was used to assist in creating the Wiki documentation.
 
 ## Final Notes
 

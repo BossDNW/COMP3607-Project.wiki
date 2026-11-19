@@ -1,4 +1,3 @@
-
 # System Architecture
 
 ## Architectural Overview
@@ -92,7 +91,7 @@ classDiagram
         -int successes
         -int failures
         -Map errors
-        +accept(TelemetryEvent) void
+        +update(TelemetryEvent) void
         +getSuccessRate() double
         +getCompileIntervals() List
     }
@@ -156,7 +155,6 @@ The factory implementations are nested static classes within `ReportFactory.java
 
 External BlueJ library classes and listener interfaces are not expanded in this diagram.
 
-The full diagram should be checked against the final compiled code.
 
 ## Important Relationships
 

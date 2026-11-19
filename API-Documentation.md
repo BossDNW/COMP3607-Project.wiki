@@ -1,4 +1,3 @@
-
 # API Documentation and JavaDocs
 
 ## Overview
@@ -59,7 +58,7 @@ Important methods:
 
 | Method | Description |
 |---|---|
-| `accept()` | Processes an event |
+| `update()` | Processes an event |
 | `getSuccessRate()` | Calculates compilation success rate |
 | `getCompileIntervals()` | Returns intervals between compilations |
 | `getErrors()` | Returns error frequencies |
@@ -130,14 +129,6 @@ target/site/apidocs/
 ```
 
 The final project must include meaningful documentation comments in the actual source files, not only method descriptions in this Wiki.
-
-## Final API Documentation
-
-**Generated JavaDoc link:** [Insert link if published]
-
-**JavaDoc generation result:** [Enter verified result]
-
-Add the source links for all nine production files.
 
 ## Additional Documentation
 

@@ -1,9 +1,8 @@
-
 # Integration Overview
 
 **Subsystem:** Integration
 
-**Responsible member:** [Member 1]
+**Responsible member:** D'mari Williams
 
 **Package:** `com.telemetry.integration`
 

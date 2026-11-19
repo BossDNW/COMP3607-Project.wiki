@@ -1,7 +1,6 @@
-
 # Report Design Patterns
 
-**Responsible member:** [Member 3]
+**Responsible member:** Gabriella Forrester
 
 The Reporting subsystem uses two design patterns:
 
@@ -189,7 +188,7 @@ The Observer pattern connects `Session` and `SessionStats`.
 
 `Session` stores observers and notifies them when a telemetry event is recorded.
 
-`SessionStats` implements `Consumer<TelemetryEvent>` and updates its statistics when notified.
+`SessionStats` implements `TelemetryObserver` and updates its statistics when notified.
 
 ```mermaid
 classDiagram
@@ -199,13 +198,13 @@ classDiagram
         +record(type, name, details) void
     }
 
-    class Consumer~TelemetryEvent~ {
+    class TelemetryObserver {
         <<interface>>
-        +accept(TelemetryEvent) void
+        +update(TelemetryEvent) void
     }
 
     class SessionStats {
-        +accept(TelemetryEvent) void
+        +update(TelemetryEvent) void
     }
 
     class TelemetryEvent {
@@ -215,8 +214,8 @@ classDiagram
         -details
     }
 
-    Consumer~TelemetryEvent~ <|.. SessionStats
-    Session --> Consumer~TelemetryEvent~ : notifies
+    TelemetryObserver <|.. SessionStats
+    Session --> TelemetryObserver : notifies
     Session --> TelemetryEvent : stores
     SessionStats ..> TelemetryEvent : processes
 ```
@@ -236,7 +235,3 @@ classDiagram
 | Factory Method | Delegate exporter creation | `ReportFactory`, nested factory subclasses |
 
 No Singleton pattern is used as one of the three required patterns.
-
-## Source Code References
-
-Add links to the final GitHub source files for each implementation after the package restructuring is committed.

@@ -1,9 +1,8 @@
-
 # Reporting Overview
 
 **Subsystem:** Reporting
 
-**Responsible member:** [Member 3]
+**Responsible member:** Gabriella Forrester
 
 **Package:** `com.telemetry.reporting`
 

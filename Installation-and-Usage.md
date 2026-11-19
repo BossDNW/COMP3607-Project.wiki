@@ -1,4 +1,3 @@
-
 # Installation and Usage
 
 ## Requirements
@@ -68,7 +67,6 @@ Expected JAR location:
 target/bluej-telemetry-2.0-SNAPSHOT.jar
 ```
 
-The JAR name should be verified after a successful build.
 
 ## Install in BlueJ
 
@@ -144,20 +142,6 @@ This causes an `ArithmeticException`.
 
 The extension should record the supported compilation and execution events.
 
-## Verification
-
-Before submission, confirm:
-
-- Maven build succeeds.
-- All JUnit tests pass.
-- The extension loads in BlueJ.
-- The Tools menu is visible.
-- Session events are recorded.
-- JSON export succeeds.
-- PDF export succeeds.
-- Both PDF pages are readable.
-- The reported values match the demonstration session.
-
 ## Troubleshooting
 
 ### Extension Does Not Load
@@ -175,9 +159,3 @@ Check the output folders, access permissions, and BlueJ error output.
 ### Tests Fail
 
 Review the Maven Surefire reports in `target/surefire-reports`.
-
-## Note
-
-The installation steps describe the intended V2 deployment.
-
-Update this page with the successful build output and screenshots after testing the final version.

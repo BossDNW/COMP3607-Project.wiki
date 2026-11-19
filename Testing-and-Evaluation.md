@@ -1,4 +1,3 @@
-
 # Testing and Evaluation
 
 ## Testing Approach
@@ -63,15 +62,13 @@ target/site/jacoco/index.html
 
 The project rubric specifies a target of at least 75% code coverage for the highest testing category.
 
-**Actual JaCoCo instruction coverage:** [Enter verified percentage]
+**Actual JaCoCo instruction coverage:** 81% (1,672 of 2,060 instructions).
 
-**Tests passed:** [Enter verified count]
+**Branch coverage:** 57% (97 of 168 branches).
 
-**Tests failed:** [Enter verified count]
+The reported instruction coverage exceeds the 75% target.
 
-**Build result:** [BUILD SUCCESS or BUILD FAILURE]
-
-Do not replace these fields until the final Maven build has been executed.
+See the detailed coverage breakdown in Testing Evidence.
 
 ## Manual Testing in BlueJ
 
@@ -157,51 +154,40 @@ The JSON report should contain an estimated idle duration based on the observed 
 
 This is not a measurement of actual keyboard inactivity.
 
-## Results Table
-
-Complete the table after manual testing.
-
-| Scenario | Expected Result | Actual Result | Status |
-|---|---|---|---|
-| Successful compilation | Success event recorded | [Enter] | [Pass/Fail] |
-| Failed compilation | Failure and diagnostic recorded | [Enter] | [Pass/Fail] |
-| Method execution | Execution event recorded | [Enter] | [Pass/Fail] |
-| Runtime exception | Runtime error event recorded | [Enter] | [Pass/Fail] |
-| Saved edit | Edit activity detected | [Enter] | [Pass/Fail] |
-| JSON export | Valid JSON generated | [Enter] | [Pass/Fail] |
-| PDF export | Two-page PDF generated | [Enter] | [Pass/Fail] |
-| Session close | Final export requested | [Enter] | [Pass/Fail] |
-
 ## Testing Evidence
 
-Add screenshots of:
+### JaCoCo 0.8.13 - instruction and branch coverage
 
-1. Maven test execution.
-2. Surefire test summary.
-3. JaCoCo total coverage.
-4. BlueJ compilation success.
-5. BlueJ compiler error.
-6. BlueJ runtime error.
-7. Generated JSON.
-8. PDF page 1.
-9. PDF page 2.
+| Package | Instructions | Branches |
+|---|---:|---:|
+| Total | 81% | 57% |
+| com.telemetry.integration | 68% | 50% |
+| com.telemetry.reporting | 89% | 52% |
+| com.telemetry | 0% | N/A |
+| com.telemetry.monitoring | 98% | 87% |
 
-## Demo Video
+### Report and session evidence
 
-**YouTube demonstration:** [Insert video URL]
+JSON export: the supplied report contains session metadata and event history.
 
-The demonstration should include three distinct scenarios representing correct, partially correct, and incorrect programming interactions.
+PDF export: the supplied report contains two pages and both required charts.
 
-It should also demonstrate the generated reports and explain the collected telemetry.
+Session close: the JSON lists `Project_Opened` and `Project_Closed` events.
+
+Activity: the 408-second session reports 180 active and 228 idle seconds.
+
+No compilation, execution or saved-edit events appear in this sample.
 
 ## Testing Limitations
 
-Mocked event tests validate callback-handling logic but do not prove the extension is correctly integrated into BlueJ.
-
-Actual integration testing is therefore required.
+Mocked event tests validate callback-handling logic but do not prove integration with BlueJ. Actual integration testing is therefore required.
 
 The number of JUnit tests alone does not establish code coverage.
 
+The supplied screenshots demonstrate exports and session activity estimates, not the outcomes of compilation, execution or saved-edit test scenarios.
+
 ## Final Evaluation
 
-Complete this section with the group's actual results, outstanding defects, and conclusions after testing.
+Reported instruction coverage is 81%, exceeding the 75% target.
+
+The sample reports demonstrate local JSON and two-page PDF generation.

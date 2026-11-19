@@ -21,10 +21,10 @@ It contains two production classes.
 
 ## SessionStats
 
-`SessionStats` implements Java's `Consumer<TelemetryEvent>` interface.
+`SessionStats` implements the `TelemetryObserver` interface.
 
 ```java
-public class SessionStats implements Consumer<TelemetryEvent> {}
+public class SessionStats implements TelemetryObserver {}
 ```
 
 This class receives events from the `Session` object and updates the associated statistics.
@@ -72,7 +72,7 @@ The Monitoring subsystem participates in the Observer pattern.
 
 `SessionStats` is registered as an observer of `Session`.
 
-When an event is recorded, the session calls the observer's `accept()` method.
+When an event is recorded, the session calls the observer's `update()` method.
 
 This keeps statistics calculations separate from BlueJ event handling.
 

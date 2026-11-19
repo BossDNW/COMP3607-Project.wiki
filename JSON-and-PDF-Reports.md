@@ -1,7 +1,6 @@
-
 # JSON and PDF Reports
 
-**Responsible member:** [Member 3]
+**Responsible member:** Gabriella Forrester
 
 **Main classes:** `JsonReport.java`, `PdfReport.java`
 
@@ -162,14 +161,9 @@ PDF files are stored in the BlueJ telemetry-reports directory.
 
 ## Report Screenshots
 
-Add verified screenshots of:
+The screenshots below show the exported JSON and both PDF pages for the DemoWalkthrough session.
 
-1. A generated JSON report.
-2. PDF page 1.
-3. PDF page 2.
-4. The output folders containing generated files.
-
-Do not use the illustrative JSON example as evidence of a completed BlueJ session.
+The session recorded project opening and closing, with no compilation or execution events. The reports show the corresponding zero counts.
 
 ## Limitations
 
@@ -183,3 +177,17 @@ Do not use the illustrative JSON example as evidence of a completed BlueJ sessio
 - [[Reporting-Overview]]
 - [[Report-Design-Patterns]]
 - [[Testing-and-Evaluation]]
+
+### Generated JSON report - DemoWalkthrough
+
+![Generated JSON report](images/generated-json.png)
+
+Session report showing project lifecycle and estimated active/idle time.
+
+### Generated PDF report - page 1
+
+![Generated PDF report page 1](images/generated-pdf-page-1.png)
+
+### Generated PDF report - page 2
+
+![Generated PDF report page 2](images/generated-pdf-page-2.png)

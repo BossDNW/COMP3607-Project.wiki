@@ -1,4 +1,3 @@
-
 # BlueJ Telemetry Extension
 
 ## Project Overview

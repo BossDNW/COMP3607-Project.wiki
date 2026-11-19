@@ -1,7 +1,6 @@
-
 # Session Management
 
-**Responsible member:** [Member 1]
+**Responsible member:** D'mari Williams
 
 **Main class:** `Session.java`
 
@@ -66,8 +65,8 @@ The method prevents events from being recorded before a session starts or after 
 private void addEvent(TelemetryEvent event) {
     events.add(event);
 
-    for (Consumer<TelemetryEvent> observer : observers) {
-        observer.accept(event);
+    for (TelemetryObserver observer : observers) {
+        observer.update(event);
     }
 }
 ```

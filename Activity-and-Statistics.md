@@ -14,7 +14,7 @@ It receives events from the `Session` class using the Observer pattern.
 
 ```java
 @Override
-public void accept(TelemetryEvent event) {
+public void update(TelemetryEvent event) {
     switch (event.getType()) {
         case "COMPILATION_STARTED":
             attempts++;
@@ -43,7 +43,7 @@ Each event type updates the relevant counter or collection.
 
 Compilation success rate is calculated as:
 
-\[SuccessRate = \frac{SuccessfulCompilations}{CompilationAttempts}\times 100\]
+Success rate = (Successful compilations / Compilation attempts) × 100
 
 Java implementation:
 
@@ -100,9 +100,7 @@ The extension records timestamps when compilations begin.
 
 Intervals are calculated using the difference between consecutive compilation timestamps.
 
-\[
-Interval_i = Time_i - Time_{i-1}
-\]
+Interval = current compilation time − previous compilation time
 
 Java:
 
@@ -144,9 +142,7 @@ Estimated active time:
 
 ## Active Time Formula
 
-\[
-ActiveTime = SessionDuration - EstimatedIdleTime
-\]
+Active time = Session duration − Estimated idle time
 
 Java:
 

@@ -1,4 +1,3 @@
-
 # SOLID Principles
 
 The application applies object-oriented design principles to separate responsibilities and reduce coupling between components.

@@ -1,4 +1,3 @@
-
 # COMP3607 Wiki
 
 ## General
